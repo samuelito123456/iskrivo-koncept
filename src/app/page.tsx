@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -16,7 +17,38 @@ import Counter from "@/components/Counter";
 import HeroGlow from "@/components/HeroGlow";
 import Steps from "@/components/Steps";
 import { services } from "@/config/content";
-import { site } from "@/config/site";
+import { site, SITE_URL } from "@/config/site";
+import { pageMeta } from "@/config/seo";
+
+export const metadata: Metadata = pageMeta(
+  "Elektrikár Bratislava – Iskrivo | Elektroinštalácie, revízie, NONSTOP",
+  "Elektrikár v Bratislave a okolí do 40 km. Elektroinštalácie, revízie, osvetlenie, smart home a havarijná služba NONSTOP s výjazdom do 60 minút.",
+  "/",
+);
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  name: "Iskrivo, s.r.o.",
+  url: `${SITE_URL}/`,
+  image: `${SITE_URL}/og-image.jpg`,
+  telephone: "+421915406456",
+  email: "ahoj@novumagency.sk",
+  priceRange: "€€",
+  address: { "@type": "PostalAddress", addressLocality: "Bratislava", addressCountry: "SK" },
+  areaServed: [
+    { "@type": "City", name: "Bratislava" },
+    { "@type": "GeoCircle", geoMidpoint: { "@type": "GeoCoordinates", latitude: 48.1486, longitude: 17.1077 }, geoRadius: 40000 },
+  ],
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "07:00",
+      closes: "18:00",
+    },
+  ],
+};
 
 const heroStats = [
   { to: 12, suffix: "+", label: "rokov praxe" },
@@ -52,6 +84,7 @@ const i = (n: number) => ({ ["--i" as string]: n });
 export default function HomePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {/* 7.1 HERO */}
       <section data-hero className="panel hero" aria-labelledby="hero-title">
         <div className="hero-photo absolute inset-0 -z-10 bg-panel">

@@ -10,6 +10,7 @@ import RevealInit from "@/components/RevealInit";
 import SmoothScroll from "@/components/SmoothScroll";
 import ScrollFx from "@/components/ScrollFx";
 import { SITE_URL } from "@/config/site";
+import { pageMeta } from "@/config/seo";
 
 const crimson = Crimson_Pro({
   subsets: ["latin", "latin-ext"],
@@ -34,9 +35,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Elektrikár Bratislava – Iskrivo | Elektroinštalácie, revízie, NONSTOP",
-  description:
+  ...pageMeta(
+    "Elektrikár Bratislava – Iskrivo | Elektroinštalácie, revízie, NONSTOP",
     "Elektrikár v Bratislave a okolí do 40 km. Elektroinštalácie, revízie, osvetlenie, smart home a havarijná služba NONSTOP s výjazdom do 60 minút.",
+    "/",
+  ),
 };
 
 export const viewport: Viewport = {

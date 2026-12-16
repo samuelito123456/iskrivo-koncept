@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/config/seo";
 import { CloudLightning, Droplets, Flame, Power, ShieldAlert, TriangleAlert, ZapOff } from "lucide-react";
 import Btn from "@/components/Btn";
 import Photo from "@/components/Photo";
@@ -7,12 +8,11 @@ import Steps from "@/components/Steps";
 import Faq from "@/components/Faq";
 import { site } from "@/config/site";
 
-export const metadata: Metadata = {
-  title: "Havarijná služba elektrikára NONSTOP Bratislava – Iskrivo",
-  description:
-    "Havarijný elektrikár v Bratislave a okolí NONSTOP. Výjazd do 60 minút aj v noci, cez víkend a sviatky. Výpadok prúdu, iskrenie, vyhadzujúci istič. Volajte 0915 406 456.",
-  alternates: { canonical: "/havarijna-sluzba/" },
-};
+export const metadata: Metadata = pageMeta(
+  "Havarijná služba elektrikára NONSTOP Bratislava – Iskrivo",
+  "Havarijný elektrikár v Bratislave a okolí NONSTOP. Výjazd do 60 minút aj v noci, cez víkend a sviatky. Výpadok prúdu, iskrenie, vyhadzujúci istič. Volajte 0915 406 456.",
+  "/havarijna-sluzba/",
+);
 
 const problems = [
   { icon: ZapOff, title: "Výpadok prúdu", text: "V celom byte, dome alebo jednej časti." },

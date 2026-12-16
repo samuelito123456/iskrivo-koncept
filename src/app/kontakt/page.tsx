@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/config/seo";
 import { Check, Clock, Mail, Phone } from "lucide-react";
 import Btn from "@/components/Btn";
 import Faq from "@/components/Faq";
 import Questionnaire from "@/components/Questionnaire";
 import { site } from "@/config/site";
 
-export const metadata: Metadata = {
-  title: "Objednať elektrikára – Iskrivo Bratislava",
-  description:
-    "Objednajte elektrikára v Bratislave a okolí za 60 sekúnd. Krátky dotazník, ozveme sa do 30 minút v pracovnom čase. Havarijná linka NONSTOP 0915 406 456.",
-  alternates: { canonical: "/kontakt/" },
-};
+export const metadata: Metadata = pageMeta(
+  "Objednať elektrikára – Iskrivo Bratislava",
+  "Objednajte elektrikára v Bratislave a okolí za 60 sekúnd. Krátky dotazník, ozveme sa do 30 minút v pracovnom čase. Havarijná linka NONSTOP 0915 406 456.",
+  "/kontakt/",
+);
 
 const towns = [
   "Bratislava (všetky mestské časti)",

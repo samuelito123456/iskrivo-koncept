@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/config/seo";
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 import Btn from "@/components/Btn";
@@ -6,12 +7,11 @@ import Photo from "@/components/Photo";
 import { services } from "@/config/content";
 import { site } from "@/config/site";
 
-export const metadata: Metadata = {
-  title: "Služby a cenník elektrikára – Iskrivo Bratislava",
-  description:
-    "Elektroinštalácie, revízie, havarijná služba, osvetlenie, smart home a rozvádzače v Bratislave a okolí. Orientačný cenník s DPH, presnú cenu povieme po obhliadke.",
-  alternates: { canonical: "/sluzby/" },
-};
+export const metadata: Metadata = pageMeta(
+  "Služby a cenník elektrikára – Iskrivo Bratislava",
+  "Elektroinštalácie, revízie, havarijná služba, osvetlenie, smart home a rozvádzače v Bratislave a okolí. Orientačný cenník s DPH, presnú cenu povieme po obhliadke.",
+  "/sluzby/",
+);
 
 const FORM = "/kontakt/#dotaznik";
 
