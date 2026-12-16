@@ -52,7 +52,7 @@ const details: Detail[] = [
   {
     id: "havarijna",
     photo: "havaria",
-    alt: "Elektrikár opravuje rozvádzač pri poruche",
+    alt: "Iskry v tme",
     includes: [
       "Výpadok prúdu a vyhadzujúci istič",
       "Iskrenie a zápach spáleniny",

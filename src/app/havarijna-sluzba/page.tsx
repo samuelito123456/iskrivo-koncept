@@ -53,7 +53,7 @@ export default function EmergencyPage() {
       {/* 9.1 HERO */}
       <section data-hero className="panel hero" aria-labelledby="hav-title">
         <div className="hero-photo absolute inset-0 -z-10 bg-panel">
-          <Photo name="havaria" alt="Elektrikár pri oprave rozvádzača" sizes="100vw" priority />
+          <Photo name="havaria" alt="Iskry v tme" sizes="100vw" priority />
         </div>
         <div
           className="absolute inset-0 -z-10 bg-gradient-to-t from-[#0e0e0e] via-[#0e0e0e]/80 to-[#0e0e0e]/35 lg:bg-gradient-to-r lg:from-[#0e0e0e]/95 lg:via-[#0e0e0e]/70 lg:to-[#0e0e0e]/20"

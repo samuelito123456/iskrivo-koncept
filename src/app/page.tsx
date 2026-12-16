@@ -211,7 +211,7 @@ export default function HomePage() {
               <div className="parallax" data-parallax>
                 <Photo
                   name="havaria"
-                  alt="Elektrikár opravuje rozvádzač"
+                  alt="Iskry v tme"
                   sizes="(min-width: 1024px) 46vw, 100vw"
                   className="h-full w-full object-cover"
                 />

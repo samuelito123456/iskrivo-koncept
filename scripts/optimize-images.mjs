@@ -13,11 +13,13 @@ const WIDTHS = [640, 1080, 1600, 2400];
 
 // Orezanie fotiek na výšku do pomeru 3:2 (pos = relatívna pozícia výrezu zhora 0–1)
 const CROP = {
-  havaria: { ratio: 3 / 2, pos: 0.3 },
   elektroinstalacie: { ratio: 3 / 2, pos: 0.55 },
   revizie: { ratio: 3 / 2, pos: 0.55 },
   "realizacia-4": { ratio: 3 / 2, pos: 0.45 },
 };
+
+// Zrkadlové otočenie (iskry sprava, vľavo tma pre text)
+const FLOP = new Set(["havaria"]);
 
 fs.mkdirSync(outDir, { recursive: true });
 const manifest = {};
@@ -25,6 +27,7 @@ const manifest = {};
 for (const file of fs.readdirSync(rawDir).filter((f) => f.endsWith(".jpg"))) {
   const name = path.basename(file, ".jpg");
   let img = sharp(path.join(rawDir, file)).rotate();
+  if (FLOP.has(name)) img = img.flop();
   const meta = await img.metadata();
   const w = meta.width;
   let h = meta.height;
