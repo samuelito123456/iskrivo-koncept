@@ -52,7 +52,7 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-[13px] text-muted lg:flex-row lg:items-center lg:justify-between lg:gap-6">
           <p>© 2026 {site.legalName}</p>
-          <p>Fotografie: Unsplash</p>
+          <p>Fotografie: Pexels</p>
           <p>
             <a
               href={site.agencyUrl}
