@@ -1,4 +1,4 @@
-export const SITE_URL = "https://iskrivo.vercel.app";
+export const SITE_URL = "https://iskrivo-koncept.vercel.app";
 
 export const site = {
   name: "Iskrivo",
