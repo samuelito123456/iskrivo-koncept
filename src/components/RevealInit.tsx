@@ -3,7 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 
-const SELECTOR = ".reveal, .reveal-pop, .reveal-line, .reveal-line-y, .reveal-photo";
+const SELECTOR = ".reveal, .reveal-pop, .reveal-line, .reveal-line-y, .reveal-photo, .light-icons";
 
 /**
  * Reveal systém: IntersectionObserver pridá triedu `is-in` (raz).

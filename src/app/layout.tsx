@@ -8,6 +8,7 @@ import Footer from "@/components/Footer";
 import MobileBar from "@/components/MobileBar";
 import RevealInit from "@/components/RevealInit";
 import SmoothScroll from "@/components/SmoothScroll";
+import ScrollFx from "@/components/ScrollFx";
 import { SITE_URL } from "@/config/site";
 
 const crimson = Crimson_Pro({
@@ -68,6 +69,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <MobileBar />
         <RevealInit />
         <SmoothScroll />
+        <ScrollFx />
       </body>
     </html>
   );
