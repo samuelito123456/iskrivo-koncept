@@ -212,7 +212,7 @@ export default function HomePage() {
             {services.map((s, n) => {
               const Icon = s.icon;
               return (
-                <li key={s.slug} className="reveal" style={i(n)}>
+                <li key={s.slug} className="reveal" style={i(n + 2)}>
                   <Link
                     href={s.href}
                     className="card service-card flex h-full items-center gap-4 p-4 sm:flex-col sm:items-start sm:p-5"
@@ -252,7 +252,7 @@ export default function HomePage() {
               {guarantees.map((g, n) => {
                 const Icon = g.icon;
                 return (
-                  <li key={g.title} className="reveal" style={i(n)}>
+                  <li key={g.title} className="reveal" style={i(n + 2)}>
                     <span className="light-icon block text-gold" style={i(n)}>
                       <Icon size={26} strokeWidth={1.5} aria-hidden="true" />
                     </span>
@@ -315,7 +315,7 @@ export default function HomePage() {
           aria-label="Realizácie"
         >
           {projects.map((p, n) => (
-            <li key={p.img} className="reveal-photo w-[82%] flex-none sm:w-[46%] lg:w-auto" style={i(n)}>
+            <li key={p.img} className="reveal-photo w-[82%] flex-none sm:w-[46%] lg:w-auto" style={i(n + 2)}>
               <figure>
                 <div className="relative aspect-[4/3] overflow-hidden rounded-[18px] bg-card">
                   <div className="parallax" data-parallax>

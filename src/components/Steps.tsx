@@ -80,7 +80,7 @@ export default function Steps({ steps }: { steps: Step[] }) {
       />
 
       {steps.map((s, i) => (
-        <li key={s.title} className="step reveal relative" style={{ ["--i" as string]: i }}>
+        <li key={s.title} className="step reveal relative" style={{ ["--i" as string]: i + 2 }}>
           <span
             className="step-node absolute -left-11 top-[9px] grid size-[13px] place-items-center rounded-full border border-gold bg-panel lg:static lg:mb-7 lg:mt-[9px]"
             aria-hidden="true"
